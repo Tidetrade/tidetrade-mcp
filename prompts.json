@@ -1,0 +1,51 @@
+{
+  "prompts": [
+    {
+      "name": "check_holdings",
+      "title": "Check my holdings against their lines",
+      "description": "Which of the coins you hold are tide out by the published rule on the last completed candle, with the share by count and by weight.",
+      "arguments": [
+        {
+          "name": "symbols",
+          "description": "The symbols you hold, comma-separated, e.g. BTC, ETH, SOL",
+          "required": true
+        },
+        {
+          "name": "weights",
+          "description": "Optional weights in the same order, on any scale",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "what_flipped",
+      "title": "What flipped this week",
+      "description": "The flips on the newest candle and in the latest Sunday Tide Report, and how breadth moved.",
+      "arguments": []
+    },
+    {
+      "name": "is_in_uptrend",
+      "title": "Is this coin in an uptrend by the rule",
+      "description": "One asset's state on the last completed daily and weekly candle, its room to the line, its last flip and its record.",
+      "arguments": [
+        {
+          "name": "asset",
+          "description": "Symbol, id or name, e.g. SOL",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "verify_claim",
+      "title": "Verify a claim about a state or a flip",
+      "description": "Check a claim such as \"Bitcoin flipped to tide in on 2026-12-03\" against the hashed ledger.",
+      "arguments": [
+        {
+          "name": "claim",
+          "description": "The claim in words, with the asset, the state or flip, and the date if known",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+name: tidetrade
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - crypto
+    - market-data
+    - trend
+    - remote
+about:
+  title: TideTrade
+  description: One crypto trend rule on 140 assets: states, flips, the record, holdings against their lines. Free.
+  icon: https://tidetrade.app/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://tidetrade.app/mcp

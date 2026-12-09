@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.tidetrade/tidetrade",
+  "title": "TideTrade",
+  "description": "One crypto trend rule on 140 assets: states, flips, the record, holdings against their lines. Free.",
+  "version": "1.3.1",
+  "websiteUrl": "https://tidetrade.app/docs/api#mcp",
+  "repository": {
+    "url": "https://github.com/Tidetrade/tidetrade-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tidetrade.app/mcp"
+    }
+  ]
+}

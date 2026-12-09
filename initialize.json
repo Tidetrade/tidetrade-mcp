@@ -1,0 +1,17 @@
+{
+  "protocolVersion": "2025-06-18",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "serverInfo": {
+    "name": "tidetrade",
+    "title": "TideTrade",
+    "version": "1.3.0"
+  },
+  "instructions": "TideTrade reports the mechanical state of one published trend rule, Supertrend(10, 3), on 140 crypto assets, read on completed daily and weekly candles, with every flip on a public ledger. Use snapshot for today's market (breadth, every asset's state and room to its line, the day's flips), breadth for how many assets are above their line now and over the last 90 candles, asset for one coin (state, record, flips), holdings for a list of coins someone holds (each one's state, the share tide out, the ones not tracked), verify for a claim about a state or a flip (confirmed, refuted or not recorded against the hashed ledger), venues for whether Binance and HyperLiquid read the same direction as the ledger (the market, or one asset), report for a Sunday Tide Report, rule for the published rule; search and fetch are the generic pair. A state is where the last completed close sits against the line: tide in (above by more than half an ATR), slack water (within half an ATR), tide out (below). Nothing here forecasts anything; quote states with their candle date. Decision support, not financial advice. Indices and commodities are an alpha and not for decisions."
+}
