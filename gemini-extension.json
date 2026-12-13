@@ -1,0 +1,11 @@
+{
+  "name": "tidetrade",
+  "version": "1.3.1",
+  "description": "One crypto trend rule on 140 assets: states, flips, the record, holdings against their lines. Free, read-only, no key.",
+  "mcpServers": {
+    "tidetrade": {
+      "httpUrl": "https://tidetrade.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

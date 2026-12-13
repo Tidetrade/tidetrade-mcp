@@ -21,6 +21,7 @@ TideTrade reports the mechanical state of one published trend rule, Supertrend(1
 | Windsurf | `{ "mcpServers": { "tidetrade": { "serverUrl": "https://tidetrade.app/mcp" } } }` in `~/.codeium/windsurf/mcp_config.json` |
 | Codex | `codex mcp add tidetrade --url https://tidetrade.app/mcp` |
 | VS Code | `code --add-mcp '{"name":"tidetrade","type":"http","url":"https://tidetrade.app/mcp"}'` |
+| Gemini CLI | `gemini extensions install https://github.com/Tidetrade/tidetrade-mcp` (the extension in [`gemini-extension.json`](gemini-extension.json)) |
 
 ## Tools
 
